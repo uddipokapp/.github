@@ -1,7 +1,8 @@
 <p align="center"><a href="https://uddipok.com"><img src="./banner.svg" alt="Uddipok — Smart Question Paper Builder for Bangladesh" width="100%" /></a></p>
 
 <h2 align="center">উদ্দীপক (Uddipok)</h2>
-<p align="center"><strong>Smart question paper builder for Bangladeshi schools, colleges, madrasas &amp; coaching centers — print-ready in minutes.</strong></p>
+<p align="center"><strong>কম ঝামেলা, বেশি মান — উদ্দীপকে সমাধান।</strong></p>
+<p align="center">Smart question paper builder for Bangladeshi schools, colleges, madrasas &amp; coaching centers — print-ready in minutes.</p>
 
 <p align="center">
 <a href="https://uddipok.com"><img src="https://img.shields.io/badge/Website-uddipok.com-5B42F3?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
@@ -9,6 +10,7 @@
 <a href="https://uddipok.com/download"><img src="https://img.shields.io/badge/Apps-Desktop%20%26%20Android-0F172A?style=flat-square&logo=android&logoColor=white" alt="Download Apps" /></a>
 <a href="https://www.facebook.com/uddipokapp"><img src="https://img.shields.io/badge/Facebook-uddipokapp-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
 <a href="https://www.linkedin.com/company/uddipokapp/"><img src="https://img.shields.io/badge/LinkedIn-uddipokapp-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.youtube.com/@uddipokapp"><img src="https://img.shields.io/badge/YouTube-%40uddipokapp-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
 <a href="mailto:support@uddipok.com"><img src="https://img.shields.io/badge/Support-support%40uddipok.com-64748B?style=flat-square&logo=gmail&logoColor=white" alt="Support" /></a>
 </p>
 
@@ -16,7 +18,7 @@
 
 ### What We Build
 
-**Uddipok** helps teachers and academic teams across Bangladesh move from hours of manual typing and formatting to clean, board-standard, print-ready question papers in minutes.
+**Uddipok** helps teachers and academic teams across Bangladesh move from hours of manual typing and formatting to clean, board-standard, print-ready question papers in minutes — building toward a unified digital operating system for modern educational institutions.
 
 | Feature | Details |
 | :--- | :--- |
@@ -38,8 +40,9 @@
 - **User Guide:** [uddipok.com/guide](https://uddipok.com/guide)
 - **Facebook Page:** [facebook.com/uddipokapp](https://www.facebook.com/uddipokapp)
 - **LinkedIn Page:** [linkedin.com/company/uddipokapp](https://www.linkedin.com/company/uddipokapp/)
+- **YouTube Channel:** [youtube.com/@uddipokapp](https://www.youtube.com/@uddipokapp)
 - **Support Email:** [support@uddipok.com](mailto:support@uddipok.com)
 
 ---
 
-<p align="center"><sub>Built with care in Dhaka, Bangladesh for educators everywhere.</sub></p>
+<p align="center"><sub>কম ঝামেলা, বেশি মান — উদ্দীপকে সমাধান। · Built with care in Dhaka, Bangladesh.</sub></p>
